@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+  background-image: radial-gradient(circle at 20% 20%, rgba(16, 185, 129, 0.15), transparent 55%),
+    radial-gradient(circle at 80% 10%, rgba(14, 165, 233, 0.12), transparent 50%),
+    radial-gradient(circle at 50% 75%, rgba(139, 92, 246, 0.2), transparent 55%);
+  min-height: 100vh;
+}
+
+@layer components {
+  .range {
+    @apply h-2 w-full appearance-none rounded-full bg-slate-800;
+    outline: none;
+  }
+
+  .range::-webkit-slider-thumb {
+    @apply h-4 w-4 cursor-pointer appearance-none rounded-full border border-emerald-300 bg-emerald-500 transition hover:bg-emerald-400;
+  }
+
+  .range::-moz-range-thumb {
+    @apply h-4 w-4 cursor-pointer rounded-full border border-emerald-300 bg-emerald-500 transition hover:bg-emerald-400;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
